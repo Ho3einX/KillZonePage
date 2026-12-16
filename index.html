@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KILLZONE — Download</title>
+  <meta name="description" content="دانلود اپلیکیشن KILLZONE برای اندروید" />
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #151923;
+      --accent: #ff3b3b;
+      --accent2: #ff8a3d;
+      --text: #e8ecf4;
+      --muted: #9aa4b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", Tahoma, "Vazirmatn", sans-serif;
+      background: radial-gradient(1200px 600px at 50% -10%, #1a1f2e 0%, var(--bg) 60%);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 460px;
+      background: var(--card);
+      border: 1px solid #232838;
+      border-radius: 18px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,.45);
+    }
+    .logo {
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 6px;
+    }
+    .tag {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+    .btn {
+      display: inline-block;
+      width: 100%;
+      padding: 16px 20px;
+      border-radius: 12px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      color: #fff;
+      font-weight: 700;
+      font-size: 17px;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(255,59,59,.35);
+      transition: transform .15s ease, filter .15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .btn:active { transform: translateY(0); }
+    .meta {
+      margin-top: 18px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.9;
+    }
+    .meta b { color: var(--text); }
+    .steps {
+      margin-top: 24px;
+      text-align: right;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.9;
+      border-top: 1px solid #232838;
+      padding-top: 18px;
+    }
+    .steps ol { margin: 8px 0 0; padding-right: 18px; }
+    .footer {
+      margin-top: 22px;
+      font-size: 12px;
+      color: #5b6478;
+    }
+    .footer a { color: var(--muted); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="logo">KILLZONE</div>
+    <div class="tag">اپلیکیشن اندروید — نسخهٔ انتشار</div>
+
+    <a class="btn" href="./KillZone.apk" download>⬇ دانلود KillZone.apk</a>
+
+    <div class="meta">
+      <div><b>حجم:</b> ~27.6 MB</div>
+      <div><b>پلتفرم:</b> Android (arm64)</div>
+      <div><b>نوع فایل:</b> APK (امضاشده)</div>
+    </div>
+
+    <div class="steps">
+      <b>نصب:</b>
+      <ol>
+        <li>فایل APK را دانلود کنید.</li>
+        <li>در تنظیمات، اجازهٔ نصب از منابع ناشناخته را فعال کنید.</li>
+        <li>فایل را باز کنید و نصب را تأیید کنید.</li>
+      </ol>
+    </div>
+
+    <div class="footer">
+      <a href="https://github.com/Ho3einX/KillZonePage">GitHub</a>
+    </div>
+  </main>
+</body>
+</html>
